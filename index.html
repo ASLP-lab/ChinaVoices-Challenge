@@ -198,11 +198,335 @@
       margin-top: 16px;
     }
 
-    .leaderboard-links a {
+    .leaderboard-links a,
+    .leaderboard-links button {
       display: flex;
       align-items: center;
       justify-content: center;
       min-height: 44px;
+      width: 100%;
+      border: 0;
+    }
+
+    .leaderboard-modal .modal-content {
+      border: 0;
+      border-radius: 12px;
+      box-shadow: 0 24px 70px rgba(16, 35, 74, 0.22);
+      overflow: hidden;
+    }
+
+    .leaderboard-modal .modal-dialog {
+      width: calc(100% - 32px);
+      max-width: 1440px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .leaderboard-modal .modal-header {
+      align-items: flex-start;
+      padding: 22px 24px 18px;
+      border-bottom-color: var(--sv-line);
+    }
+
+    .leaderboard-modal-kicker {
+      margin: 0 0 5px;
+      color: var(--sv-muted);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .leaderboard-modal .modal-title {
+      color: var(--sv-blue);
+      font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .leaderboard-modal .modal-body {
+      padding: 20px 24px 10px;
+    }
+
+    .leaderboard-modal-description {
+      margin-bottom: 16px;
+      color: var(--sv-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .leaderboard-table-shell {
+      border: 1px solid var(--sv-line);
+      border-radius: 9px;
+      overflow: auto;
+    }
+
+    .leaderboard-table {
+      min-width: 860px;
+      margin: 0;
+      color: #24324a;
+      font-size: 0.92rem;
+    }
+
+    .leaderboard-table thead th {
+      padding: 13px 12px;
+      background: #eef3fb;
+      color: var(--sv-deep);
+      font-weight: 800;
+      line-height: 1.45;
+      text-align: center;
+      vertical-align: middle;
+      white-space: normal;
+    }
+
+    .leaderboard-table tbody td {
+      padding: 11px 12px;
+      line-height: 1.45;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .leaderboard-table tbody tr:nth-child(even) td {
+      background: #fafbfe;
+    }
+
+    .leaderboard-table tbody tr:hover td {
+      background: #f2f6fd;
+    }
+
+    .leaderboard-table .leaderboard-team {
+      min-width: 140px;
+      font-weight: 700;
+    }
+
+    .leaderboard-table .leaderboard-participant {
+      min-width: 130px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+    }
+
+    .leaderboard-table .leaderboard-metric {
+      min-width: 118px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .leaderboard-table .leaderboard-note-column {
+      min-width: 150px;
+    }
+
+    .leaderboard-status {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 1rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .leaderboard-status--yes {
+      color: #087f5b;
+      background: #e7f7f0;
+    }
+
+    .leaderboard-status--no {
+      color: #c92a2a;
+      background: #fff0f0;
+    }
+
+    .leaderboard-note {
+      display: inline-block;
+      padding: 4px 9px;
+      border-radius: 999px;
+      color: #b42318;
+      background: #fff1f0;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .leaderboard-modal .modal-footer {
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px 20px;
+      border-top: 0;
+    }
+
+    .leaderboard-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      color: var(--sv-muted);
+      font-size: 0.84rem;
+    }
+
+    .leaderboard-legend > span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .leaderboard-legend .leaderboard-status {
+      width: 22px;
+      height: 22px;
+      display: inline-grid;
+      place-items: center;
+      flex: 0 0 22px;
+      padding: 0;
+      font-size: 0.82rem;
+    }
+
+    @media (min-width: 1200px) {
+      .leaderboard-table th.leaderboard-note-column,
+      .leaderboard-table td.leaderboard-note-column {
+        position: sticky;
+        right: 0;
+        z-index: 2;
+        box-shadow: -10px 0 14px -14px rgba(16, 35, 74, 0.45);
+      }
+
+      .leaderboard-table th.leaderboard-note-column {
+        z-index: 3;
+        background: #eef3fb;
+      }
+
+      .leaderboard-table td.leaderboard-note-column {
+        background: #fff;
+      }
+
+      .leaderboard-table tbody tr:nth-child(even) td.leaderboard-note-column {
+        background: #fafbfe;
+      }
+
+      .leaderboard-table tbody tr:hover td.leaderboard-note-column {
+        background: #f2f6fd;
+      }
+    }
+
+    @media (max-width: 1199.98px) {
+      .leaderboard-table-shell {
+        border: 0;
+        border-radius: 0;
+        overflow: visible;
+      }
+
+      .leaderboard-table {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        border: 0;
+        background: transparent;
+      }
+
+      .leaderboard-table thead {
+        display: none;
+      }
+
+      .leaderboard-table tbody {
+        display: grid;
+        gap: 12px;
+      }
+
+      .leaderboard-table tbody tr {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        border: 1px solid var(--sv-line);
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 5px 16px rgba(16, 35, 74, 0.06);
+        overflow: hidden;
+      }
+
+      .leaderboard-table tbody td,
+      .leaderboard-table tbody tr:nth-child(even) td,
+      .leaderboard-table tbody tr:hover td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        min-width: 0;
+        min-height: 50px;
+        padding: 10px 12px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: inset 0 -1px 0 var(--sv-line);
+        background: #fff;
+        text-align: right;
+      }
+
+      .leaderboard-table tbody td:nth-child(odd) {
+        box-shadow:
+          inset -1px 0 0 var(--sv-line),
+          inset 0 -1px 0 var(--sv-line);
+      }
+
+      .leaderboard-table tbody td::before {
+        content: attr(data-label);
+        flex: 0 0 46%;
+        color: var(--sv-muted);
+        font-family: "Noto Sans SC", "Open Sans", system-ui, sans-serif;
+        font-size: 0.78rem;
+        font-weight: 800;
+        line-height: 1.35;
+        text-align: left;
+      }
+
+      .leaderboard-table tbody td.leaderboard-team,
+      .leaderboard-table tbody td.leaderboard-participant,
+      .leaderboard-table tbody td.leaderboard-metric,
+      .leaderboard-table tbody td.leaderboard-note-column {
+        min-width: 0;
+      }
+
+      .leaderboard-table tbody td.leaderboard-note-column {
+        position: static;
+      }
+
+      .leaderboard-note {
+        max-width: 54%;
+        white-space: normal;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 767.98px) {
+      .leaderboard-modal .modal-dialog {
+        width: auto;
+        margin: 10px;
+      }
+
+      .leaderboard-modal .modal-header,
+      .leaderboard-modal .modal-body {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+
+      .leaderboard-modal .modal-footer {
+        align-items: stretch;
+        flex-direction: column;
+        padding: 12px 16px 16px;
+      }
+
+      .leaderboard-modal .modal-footer .btn {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 575.98px) {
+      .leaderboard-table tbody tr {
+        grid-template-columns: 1fr;
+      }
+
+      .leaderboard-table tbody td,
+      .leaderboard-table tbody td:nth-child(odd) {
+        box-shadow: inset 0 -1px 0 var(--sv-line);
+      }
+
+      .leaderboard-table tbody td::before {
+        flex-basis: 48%;
+      }
     }
 
     .track-card {
@@ -505,6 +829,7 @@
           <div class="col-lg-12">
             <div class="timeline-content-wrapper" data-aos="fade-up" data-aos-delay="100">
               <ul class="timeline-list-new" style="list-style: none; padding-left: 0; margin: 0;">
+                <li><strong>2026 年 7 月 26 日：</strong>竞赛最终排行榜已更新，<a class="scrollto" href="#leaderboard">点击查看排行榜</a>。</li>
                 <li><strong>2026 年 7 月 22 日：</strong>竞赛提交截止，排行榜冻结，进入成绩复核阶段，核实成绩后发布最终排行榜。</li>
                 <li><strong>2026 年 7 月 15 日：</strong>竞赛排行榜发布。</li>
                 <li><strong>2026 年 7 月 12 日：</strong>公开评测集（Open Evaluation Set）发布，竞赛报名截止。</li>
@@ -722,8 +1047,14 @@
               <h3>“限定数据方案”排行榜</h3>
               <p class="mb-0">用于最终正式排名与奖项评定。参赛队伍可根据参加任务提交对应结果文件。</p>
               <div class="leaderboard-links">
-                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17518/#/pages-tab" target="_blank" rel="noopener">中文多方言种类识别</a>
-                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17519/#/pages-tab" target="_blank" rel="noopener">中文多方言语音识别</a>
+                <button class="btn btn-sm rulesBtn" type="button" data-bs-toggle="modal"
+                  data-bs-target="#leaderboardModal" data-leaderboard-key="restricted-dialect">
+                  中文多方言种类识别
+                </button>
+                <button class="btn btn-sm rulesBtn" type="button" data-bs-toggle="modal"
+                  data-bs-target="#leaderboardModal" data-leaderboard-key="restricted-asr">
+                  中文多方言语音识别
+                </button>
               </div>
             </div>
           </div>
@@ -732,8 +1063,14 @@
               <h3>“开放数据方案”排行榜</h3>
               <p class="mb-0">用于展示不同数据条件下的系统性能上限，不用于竞赛正式排名和奖项评定。</p>
               <div class="leaderboard-links">
-                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17520/#/pages-tab" target="_blank" rel="noopener">中文多方言种类识别</a>
-                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17521/#/pages-tab" target="_blank" rel="noopener">中文多方言语音识别</a>
+                <button class="btn btn-sm rulesBtn" type="button" data-bs-toggle="modal"
+                  data-bs-target="#leaderboardModal" data-leaderboard-key="open-dialect">
+                  中文多方言种类识别
+                </button>
+                <button class="btn btn-sm rulesBtn" type="button" data-bs-toggle="modal"
+                  data-bs-target="#leaderboardModal" data-leaderboard-key="open-asr">
+                  中文多方言语音识别
+                </button>
               </div>
             </div>
           </div>
@@ -979,6 +1316,39 @@
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-primary rulesBtn" data-bs-dismiss="modal">我已了解</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade leaderboard-modal" id="leaderboardModal" tabindex="-1"
+    aria-labelledby="leaderboardModalLabel" aria-describedby="leaderboardModalDescription" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <p class="leaderboard-modal-kicker">ChinaVoices Challenge 2026 · 最终排行榜</p>
+            <h1 class="modal-title" id="leaderboardModalLabel">最终排行榜</h1>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭排行榜"></button>
+        </div>
+        <div class="modal-body">
+          <p class="leaderboard-modal-description" id="leaderboardModalDescription"></p>
+          <div class="table-responsive leaderboard-table-shell">
+            <table class="table table-bordered table-hover align-middle leaderboard-table">
+              <caption class="visually-hidden" id="leaderboardTableCaption">竞赛最终排行榜</caption>
+              <thead id="leaderboardTableHead"></thead>
+              <tbody id="leaderboardTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div class="leaderboard-legend" aria-label="提交状态说明">
+            <span><span class="leaderboard-status leaderboard-status--yes" aria-hidden="true">✓</span>已提交</span>
+            <span><span class="leaderboard-status leaderboard-status--no" aria-hidden="true">✕</span>未提交</span>
+            <!-- <span>空白：原榜单未填写</span> -->
+          </div>
+          <button type="button" class="btn btn-primary rulesBtn" data-bs-dismiss="modal">关闭</button>
         </div>
       </div>
     </div>
