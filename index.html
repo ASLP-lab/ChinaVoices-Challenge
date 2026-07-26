@@ -764,6 +764,7 @@
           <li><a class="nav-link scrollto" href="#registration">报名</a></li>
           <li><a class="nav-link scrollto" href="#timeline">时间线</a></li>
           <li><a class="nav-link scrollto" href="#leaderboard">排行榜</a></li>
+          <li><a class="nav-link scrollto" href="#results">赛事结果</a></li>
           <li><a class="nav-link scrollto" href="#faq">常见问题</a></li>
           <li><a class="nav-link scrollto" href="#organizers">组织者</a></li>
           <li>
@@ -829,7 +830,7 @@
           <div class="col-lg-12">
             <div class="timeline-content-wrapper" data-aos="fade-up" data-aos-delay="100">
               <ul class="timeline-list-new" style="list-style: none; padding-left: 0; margin: 0;">
-                <li><strong>2026 年 7 月 26 日：</strong>竞赛最终排行榜已更新，<a class="scrollto" href="#leaderboard">点击查看排行榜</a>。</li>
+                <li><strong>2026 年 7 月 26 日：</strong>竞赛最终结果已更新，<a class="scrollto" href="#results">点击查看赛事结果</a>。</li>
                 <li><strong>2026 年 7 月 22 日：</strong>竞赛提交截止，排行榜冻结，进入成绩复核阶段，核实成绩后发布最终排行榜。</li>
                 <li><strong>2026 年 7 月 15 日：</strong>竞赛排行榜发布。</li>
                 <li><strong>2026 年 7 月 12 日：</strong>公开评测集（Open Evaluation Set）发布，竞赛报名截止。</li>
@@ -1047,6 +1048,47 @@
               <h3>“限定数据方案”排行榜</h3>
               <p class="mb-0">用于最终正式排名与奖项评定。参赛队伍可根据参加任务提交对应结果文件。</p>
               <div class="leaderboard-links">
+                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17518/#/pages-tab"
+                  target="_blank" rel="noopener">中文多方言种类识别</a>
+                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17519/#/pages-tab"
+                  target="_blank" rel="noopener">中文多方言语音识别</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="info-card text-center">
+              <h3>“开放数据方案”排行榜</h3>
+              <p class="mb-0">用于展示不同数据条件下的系统性能上限，不用于竞赛正式排名和奖项评定。</p>
+              <div class="leaderboard-links">
+                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17520/#/pages-tab"
+                  target="_blank" rel="noopener">中文多方言种类识别</a>
+                <a class="btn btn-sm rulesBtn" href="https://www.codabench.org/competitions/17521/#/pages-tab"
+                  target="_blank" rel="noopener">中文多方言语音识别</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="leaderboard">
+      <div class="container">
+        <div class="section-title" data-aos="fade-up">
+          <h2>赛事结果</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-11 rich-text" data-aos="fade-up">
+            <p>
+              ChinaVoices Challenge 最终结果已完成复核并正式发布。本届赛事分别设置“限定数据方案”和“开放数据方案”两类结果，其中，“限定数据方案”用于确定竞赛正式排名及奖项，“开放数据方案”用于展示不同数据条件下的系统性能。两类方案均包含中文多方言种类识别和中文多方言语音识别两个任务，点击下方对应任务即可查看完整结果。
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6" data-aos="fade-up">
+            <div class="info-card text-center">
+              <h3>“限定数据方案”结果</h3>
+              <p class="mb-0">最终正式排名与奖项评定。点击对应任务查看竞赛最终结果。</p>
+              <div class="leaderboard-links">
                 <button class="btn btn-sm rulesBtn" type="button" data-bs-toggle="modal"
                   data-bs-target="#leaderboardModal" data-leaderboard-key="restricted-dialect">
                   中文多方言种类识别
@@ -1060,8 +1102,8 @@
           </div>
           <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="info-card text-center">
-              <h3>“开放数据方案”排行榜</h3>
-              <p class="mb-0">用于展示不同数据条件下的系统性能上限，不用于竞赛正式排名和奖项评定。</p>
+              <h3>“开放数据方案”结果</h3>
+              <p class="mb-0">展示不同数据条件下的系统性能上限，不用于竞赛正式排名和奖项评定。</p>
               <div class="leaderboard-links">
                 <button class="btn btn-sm rulesBtn" type="button" data-bs-toggle="modal"
                   data-bs-target="#leaderboardModal" data-leaderboard-key="open-dialect">
@@ -1327,16 +1369,16 @@
       <div class="modal-content">
         <div class="modal-header">
           <div>
-            <p class="leaderboard-modal-kicker">ChinaVoices Challenge 2026 · 最终排行榜</p>
-            <h1 class="modal-title" id="leaderboardModalLabel">最终排行榜</h1>
+            <p class="leaderboard-modal-kicker">ChinaVoices Challenge 2026 · 最终赛事结果</p>
+            <h1 class="modal-title" id="leaderboardModalLabel">赛事结果</h1>
           </div>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭排行榜"></button>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭赛事结果"></button>
         </div>
         <div class="modal-body">
           <p class="leaderboard-modal-description" id="leaderboardModalDescription"></p>
           <div class="table-responsive leaderboard-table-shell">
             <table class="table table-bordered table-hover align-middle leaderboard-table">
-              <caption class="visually-hidden" id="leaderboardTableCaption">竞赛最终排行榜</caption>
+              <caption class="visually-hidden" id="leaderboardTableCaption">竞赛最终赛事结果</caption>
               <thead id="leaderboardTableHead"></thead>
               <tbody id="leaderboardTableBody"></tbody>
             </table>

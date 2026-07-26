@@ -256,7 +256,7 @@
   const leaderboardData = {
     'restricted-dialect': {
       title: '“限定数据方案” — 中文多方言种类识别',
-      description: '最终正式排行榜。',
+      description: '竞赛最终结果。',
       columns: [
         { key: 'rank', label: '排名' },
         { key: 'team', label: '报名队伍名称', className: 'leaderboard-team' },
@@ -291,7 +291,7 @@
     },
     'restricted-asr': {
       title: '“限定数据方案” — 中文多方言语音识别',
-      description: '最终正式排行榜。',
+      description: '竞赛最终结果。',
       columns: [
         { key: 'rank', label: '排名' },
         { key: 'team', label: '队伍名称', className: 'leaderboard-team' },
@@ -329,7 +329,7 @@
     },
     'open-dialect': {
       title: '“开放数据方案” — 中文多方言种类识别',
-      description: '该榜单用于展示不同数据条件下的系统性能，仅作为展示参考，不作为论文邀请与正式评奖依据。',
+      description: '该结果用于展示不同数据条件下的系统性能，仅作为展示参考，不作为论文邀请与正式评奖依据。',
       columns: [
         { key: 'team', label: '队伍名称', className: 'leaderboard-team' },
         { key: 'participant', label: '排行榜参赛名称', className: 'leaderboard-participant' },
@@ -350,7 +350,7 @@
     },
     'open-asr': {
       title: '“开放数据方案” — 中文多方言语音识别',
-      description: '该榜单用于展示不同数据条件下的系统性能，仅作为展示参考，不作为论文邀请与正式评奖依据。',
+      description: '该结果用于展示不同数据条件下的系统性能，仅作为展示参考，不作为论文邀请与正式评奖依据。',
       columns: [
         { key: 'team', label: '队伍名称', className: 'leaderboard-team' },
         { key: 'participant', label: '排行榜参赛名称', className: 'leaderboard-participant' },
