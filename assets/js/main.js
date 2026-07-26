@@ -256,7 +256,7 @@
   const leaderboardData = {
     'restricted-dialect': {
       title: '“限定数据方案” — 中文多方言种类识别',
-      description: '最终正式排行榜。名次以隐藏评测集复核成绩为准，其他队伍按公开评测集成绩列示。',
+      description: '最终正式排行榜。',
       columns: [
         { key: 'rank', label: '排名' },
         { key: 'team', label: '报名队伍名称', className: 'leaderboard-team' },
@@ -291,7 +291,7 @@
     },
     'restricted-asr': {
       title: '“限定数据方案” — 中文多方言语音识别',
-      description: '最终正式排行榜。名次以隐藏评测集复核成绩为准，其他队伍按公开评测集成绩列示。',
+      description: '最终正式排行榜。',
       columns: [
         { key: 'rank', label: '排名' },
         { key: 'team', label: '队伍名称', className: 'leaderboard-team' },
