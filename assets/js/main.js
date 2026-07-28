@@ -276,7 +276,7 @@
         { rank: '3', team: 'zenava.ai', participant: 'lizongye', publicScore: '73.415813', hiddenScore: '69.53861', report: true, docker: true },
         { rank: '', team: 'JUST-AISPEECH', participant: 'justspeech', publicScore: '68.379981', hiddenScore: '', report: false, docker: null },
         { rank: '', team: '潮声潮语实验室', participant: 'chaolab', publicScore: '68.112736', hiddenScore: '', report: true, docker: null, note: '方案不符合规则' },
-        { rank: '', team: '4pd', participant: 'zhitao', publicScore: '67.564942', hiddenScore: '', report: false, docker: null },
+        { rank: '', team: '4pd', participant: 'zhitao', publicScore: '67.564942', hiddenScore: '', report: true, docker: null },
         { rank: '', team: '活泛队', participant: 'xujr2026', publicScore: '67.500279', hiddenScore: '', report: true, docker: null },
         { rank: '', team: 'voxmindlabs', participant: 'voxmindlabs', publicScore: '65.944848', hiddenScore: '', report: true, docker: null },
         { rank: '', team: 'Begonia Creek', participant: 'Begonia Creek', publicScore: '65.438814', hiddenScore: '', report: false, docker: null },
